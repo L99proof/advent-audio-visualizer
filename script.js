@@ -50,7 +50,6 @@ function draw() { // define a function called 'draw'
             (canvas.height - height)/2,
             barWidth,
             height,
-            
         ); // create one bar!
         ctx.fillRect(
             i * barWidth,
