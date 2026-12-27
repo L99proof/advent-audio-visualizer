@@ -47,18 +47,23 @@ function draw() { // define a function called 'draw'
         ctx.fillStyle = `hsl(${data[i] + 5}, 80%, 60%)`;
         ctx.fillRect(
             i * barWidth,
-            canvas.height - height,
+            (canvas.height - height)/2,
             barWidth,
             height,
             
         ); // create one bar!
         ctx.fillRect(
             i * barWidth,
-            -(canvas.height - height),
+            Math.cos(canvas.height - height),
             barWidth,
-            height,
-            
+            height,    
         ); // create a second bar!
+        ctx.fillRect(
+            i * barWidth,
+            (canvas.height - height)+10,
+            barWidth,
+            height,    
+        ); // create a third bar!
         x += 1;     
     }
 }
